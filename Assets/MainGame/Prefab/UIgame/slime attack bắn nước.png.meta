@@ -1,0 +1,470 @@
+fileFormatVersion: 2
+guid: f0b8f0b3fc44b2e4eadc72cfa22585fb
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 0
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: iPhone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: "slime attack b\u1EAFn n\u01B0\u1EDBc_0"
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 1803
+        width: 122
+        height: 116
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6dc84d732d1e4b04b9df94908df5b33f
+      internalID: 1253989379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "slime attack b\u1EAFn n\u01B0\u1EDBc_1"
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 1676
+        width: 122
+        height: 116
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 11606e99c39a92946a6a8e19ba0f5ceb
+      internalID: 1429523300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "slime attack b\u1EAFn n\u01B0\u1EDBc_2"
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 1548
+        width: 122
+        height: 116
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 427bb30cd8611dd44b129cf82642839b
+      internalID: 102781215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "slime attack b\u1EAFn n\u01B0\u1EDBc_3"
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 1420
+        width: 122
+        height: 116
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f389f1eb4bcaed141916bbb4e0f86e6d
+      internalID: 1507724236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "slime attack b\u1EAFn n\u01B0\u1EDBc_4"
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 1292
+        width: 122
+        height: 116
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2fdb19d02b35c124e8d696f87bf42dc4
+      internalID: -732468311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "slime attack b\u1EAFn n\u01B0\u1EDBc_5"
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 1164
+        width: 122
+        height: 116
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f2752b595feea7f44aa1b9ceb5a188e1
+      internalID: -948275415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "slime attack b\u1EAFn n\u01B0\u1EDBc_6"
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 1036
+        width: 122
+        height: 116
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0ace48f88da2c8f45a9188dde3ff4806
+      internalID: -1932407129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "slime attack b\u1EAFn n\u01B0\u1EDBc_7"
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 908
+        width: 122
+        height: 116
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0ccfff7083d27c741b22a732f8786dad
+      internalID: -900442598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "slime attack b\u1EAFn n\u01B0\u1EDBc_8"
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 780
+        width: 122
+        height: 116
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 50da754abe0dfa447a3338d32e43dfb3
+      internalID: 1751919779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "slime attack b\u1EAFn n\u01B0\u1EDBc_9"
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 649
+        width: 122
+        height: 116
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 43a83a4123aa3f4448f0bf389de725e7
+      internalID: -1165257333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "slime attack b\u1EAFn n\u01B0\u1EDBc_10"
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 524
+        width: 122
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6a92eef747b91014890ed1b3b601ef40
+      internalID: -1888246231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "slime attack b\u1EAFn n\u01B0\u1EDBc_11"
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 396
+        width: 122
+        height: 116
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 18ec2b2edd55ccc40b368aea0ecd273b
+      internalID: 793413440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "slime attack b\u1EAFn n\u01B0\u1EDBc_12"
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 268
+        width: 122
+        height: 116
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bc0a5d6b8458cd2489a61596e2658e86
+      internalID: 1287516745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "slime attack b\u1EAFn n\u01B0\u1EDBc_13"
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 140
+        width: 122
+        height: 116
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ccc34f41b5e459049a699dec56ac3932
+      internalID: 1654320303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "slime attack b\u1EAFn n\u01B0\u1EDBc_14"
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 12
+        width: 116
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f5b6796bb19c6e049921353d765e81a7
+      internalID: 522183322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 59e541a624bf7524bb6bfcfe7464953a
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      "slime attack b\u1EAFn n\u01B0\u1EDBc_0": 1253989379
+      "slime attack b\u1EAFn n\u01B0\u1EDBc_1": 1429523300
+      "slime attack b\u1EAFn n\u01B0\u1EDBc_10": -1888246231
+      "slime attack b\u1EAFn n\u01B0\u1EDBc_11": 793413440
+      "slime attack b\u1EAFn n\u01B0\u1EDBc_12": 1287516745
+      "slime attack b\u1EAFn n\u01B0\u1EDBc_13": 1654320303
+      "slime attack b\u1EAFn n\u01B0\u1EDBc_14": 522183322
+      "slime attack b\u1EAFn n\u01B0\u1EDBc_2": 102781215
+      "slime attack b\u1EAFn n\u01B0\u1EDBc_3": 1507724236
+      "slime attack b\u1EAFn n\u01B0\u1EDBc_4": -732468311
+      "slime attack b\u1EAFn n\u01B0\u1EDBc_5": -948275415
+      "slime attack b\u1EAFn n\u01B0\u1EDBc_6": -1932407129
+      "slime attack b\u1EAFn n\u01B0\u1EDBc_7": -900442598
+      "slime attack b\u1EAFn n\u01B0\u1EDBc_8": 1751919779
+      "slime attack b\u1EAFn n\u01B0\u1EDBc_9": -1165257333
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

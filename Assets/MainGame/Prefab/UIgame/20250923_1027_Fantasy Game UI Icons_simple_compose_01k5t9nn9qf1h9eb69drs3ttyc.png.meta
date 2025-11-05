@@ -1,0 +1,404 @@
+fileFormatVersion: 2
+guid: 56b8e93af13dbbd468d3d9f34f95b612
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 0
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: iPhone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: 20250923_1027_Fantasy Game UI Icons_simple_compose_01k5t9nn9qf1h9eb69drs3ttyc_0
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 675
+        width: 295
+        height: 297
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 96e9b342a731f8445981004d8b06ab53
+      internalID: 195558342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 20250923_1027_Fantasy Game UI Icons_simple_compose_01k5t9nn9qf1h9eb69drs3ttyc_1
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 700
+        width: 299
+        height: 275
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 999f77c1a14a3b84bba4d8cfea1da0b7
+      internalID: 480057190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 20250923_1027_Fantasy Game UI Icons_simple_compose_01k5t9nn9qf1h9eb69drs3ttyc_2
+      rect:
+        serializedVersion: 2
+        x: 788
+        y: 701
+        width: 249
+        height: 277
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1b94e2f4d2f9515448be1b9a3fe7a848
+      internalID: -1386871177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 20250923_1027_Fantasy Game UI Icons_simple_compose_01k5t9nn9qf1h9eb69drs3ttyc_3
+      rect:
+        serializedVersion: 2
+        x: 1128
+        y: 697
+        width: 338
+        height: 287
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8594c4c06c07e38418cf2b395663bdab
+      internalID: -1382669026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 20250923_1027_Fantasy Game UI Icons_simple_compose_01k5t9nn9qf1h9eb69drs3ttyc_4
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 360
+        width: 312
+        height: 301
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 47295e84ecf131844914c64860648c9a
+      internalID: 231418424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 20250923_1027_Fantasy Game UI Icons_simple_compose_01k5t9nn9qf1h9eb69drs3ttyc_5
+      rect:
+        serializedVersion: 2
+        x: 409
+        y: 364
+        width: 301
+        height: 309
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 102cefcef71cb564788dfdbf83c31253
+      internalID: -66476335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 20250923_1027_Fantasy Game UI Icons_simple_compose_01k5t9nn9qf1h9eb69drs3ttyc_6
+      rect:
+        serializedVersion: 2
+        x: 774
+        y: 383
+        width: 280
+        height: 274
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f39f26ea04e57db49a355fdc5b42438c
+      internalID: -2062733613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 20250923_1027_Fantasy Game UI Icons_simple_compose_01k5t9nn9qf1h9eb69drs3ttyc_7
+      rect:
+        serializedVersion: 2
+        x: 1135
+        y: 366
+        width: 321
+        height: 296
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e7446fa1d3e467e45afbea23271f5c3c
+      internalID: -611174400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 20250923_1027_Fantasy Game UI Icons_simple_compose_01k5t9nn9qf1h9eb69drs3ttyc_8
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 95
+        width: 259
+        height: 255
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b31b366bdf803dd4ba5d10b4e24a36b0
+      internalID: 1986970579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 20250923_1027_Fantasy Game UI Icons_simple_compose_01k5t9nn9qf1h9eb69drs3ttyc_9
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 113
+        width: 240
+        height: 241
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 86cbeb7822ed77644a3b105cd62f373d
+      internalID: 1801300323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 20250923_1027_Fantasy Game UI Icons_simple_compose_01k5t9nn9qf1h9eb69drs3ttyc_10
+      rect:
+        serializedVersion: 2
+        x: 781
+        y: 118
+        width: 248
+        height: 225
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 14c31d1aac19ba048ba54033f5ebca0b
+      internalID: -817275688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 20250923_1027_Fantasy Game UI Icons_simple_compose_01k5t9nn9qf1h9eb69drs3ttyc_11
+      rect:
+        serializedVersion: 2
+        x: 1133
+        y: 129
+        width: 326
+        height: 206
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c5a67e14403d0274481bbf2413b592b6
+      internalID: 587833261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: b94726ed0b9df5a4ab000ee946d010d1
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      20250923_1027_Fantasy Game UI Icons_simple_compose_01k5t9nn9qf1h9eb69drs3ttyc_0: 195558342
+      20250923_1027_Fantasy Game UI Icons_simple_compose_01k5t9nn9qf1h9eb69drs3ttyc_1: 480057190
+      20250923_1027_Fantasy Game UI Icons_simple_compose_01k5t9nn9qf1h9eb69drs3ttyc_10: -817275688
+      20250923_1027_Fantasy Game UI Icons_simple_compose_01k5t9nn9qf1h9eb69drs3ttyc_11: 587833261
+      20250923_1027_Fantasy Game UI Icons_simple_compose_01k5t9nn9qf1h9eb69drs3ttyc_2: -1386871177
+      20250923_1027_Fantasy Game UI Icons_simple_compose_01k5t9nn9qf1h9eb69drs3ttyc_3: -1382669026
+      20250923_1027_Fantasy Game UI Icons_simple_compose_01k5t9nn9qf1h9eb69drs3ttyc_4: 231418424
+      20250923_1027_Fantasy Game UI Icons_simple_compose_01k5t9nn9qf1h9eb69drs3ttyc_5: -66476335
+      20250923_1027_Fantasy Game UI Icons_simple_compose_01k5t9nn9qf1h9eb69drs3ttyc_6: -2062733613
+      20250923_1027_Fantasy Game UI Icons_simple_compose_01k5t9nn9qf1h9eb69drs3ttyc_7: -611174400
+      20250923_1027_Fantasy Game UI Icons_simple_compose_01k5t9nn9qf1h9eb69drs3ttyc_8: 1986970579
+      20250923_1027_Fantasy Game UI Icons_simple_compose_01k5t9nn9qf1h9eb69drs3ttyc_9: 1801300323
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

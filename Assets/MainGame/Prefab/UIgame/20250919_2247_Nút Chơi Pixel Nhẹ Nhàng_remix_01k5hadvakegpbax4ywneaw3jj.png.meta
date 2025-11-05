@@ -1,0 +1,298 @@
+fileFormatVersion: 2
+guid: 5c2c8416e596fa84fa0eb403512c43d0
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 2
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: iPhone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: "20250919_2247_N\xFAt Ch\u01A1i Pixel Nh\u1EB9 Nh\xE0ng_remix_01k5hadvakegpbax4ywneaw3jj_0"
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 658
+        width: 636
+        height: 311
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5c86166b226f76f46b474d92214ab11b
+      internalID: 10410543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "20250919_2247_N\xFAt Ch\u01A1i Pixel Nh\u1EB9 Nh\xE0ng_remix_01k5hadvakegpbax4ywneaw3jj_8"
+      rect:
+        serializedVersion: 2
+        x: 793
+        y: 342
+        width: 699
+        height: 301
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2b6902a9bd36a4642bf72219d92ad343
+      internalID: 542652414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "20250919_2247_N\xFAt Ch\u01A1i Pixel Nh\u1EB9 Nh\xE0ng_remix_01k5hadvakegpbax4ywneaw3jj_9"
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 342
+        width: 638
+        height: 299
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7738cbacf32f948449e390915cc08ed6
+      internalID: -969778635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "20250919_2247_N\xFAt Ch\u01A1i Pixel Nh\u1EB9 Nh\xE0ng_remix_01k5hadvakegpbax4ywneaw3jj_6"
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 58
+        width: 639
+        height: 276
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4f1e51ec28d03ea4c98f75da957ad750
+      internalID: -1979460397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "20250919_2247_N\xFAt Ch\u01A1i Pixel Nh\u1EB9 Nh\xE0ng_remix_01k5hadvakegpbax4ywneaw3jj_2"
+      rect:
+        serializedVersion: 2
+        x: 791
+        y: 660
+        width: 703
+        height: 307
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0934c42df52cfe4489770faa6dd15489
+      internalID: 1687831113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "20250919_2247_N\xFAt Ch\u01A1i Pixel Nh\u1EB9 Nh\xE0ng_remix_01k5hadvakegpbax4ywneaw3jj_4"
+      rect:
+        serializedVersion: 2
+        x: 793
+        y: 63
+        width: 699
+        height: 273
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3accb61e1f7d2db40b7be9641a44393f
+      internalID: -1743223273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 4a2cfad3b95ec4c44a6bcf7f16dc02ba
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      "20250919_2247_N\xFAt Ch\u01A1i Pixel Nh\u1EB9 Nh\xE0ng_remix_01k5hadvakegpbax4ywneaw3jj_0": 10410543
+      "20250919_2247_N\xFAt Ch\u01A1i Pixel Nh\u1EB9 Nh\xE0ng_remix_01k5hadvakegpbax4ywneaw3jj_1": 196070628
+      "20250919_2247_N\xFAt Ch\u01A1i Pixel Nh\u1EB9 Nh\xE0ng_remix_01k5hadvakegpbax4ywneaw3jj_10": 755041529
+      "20250919_2247_N\xFAt Ch\u01A1i Pixel Nh\u1EB9 Nh\xE0ng_remix_01k5hadvakegpbax4ywneaw3jj_11": 1469014742
+      "20250919_2247_N\xFAt Ch\u01A1i Pixel Nh\u1EB9 Nh\xE0ng_remix_01k5hadvakegpbax4ywneaw3jj_12": -759798920
+      "20250919_2247_N\xFAt Ch\u01A1i Pixel Nh\u1EB9 Nh\xE0ng_remix_01k5hadvakegpbax4ywneaw3jj_13": -771800567
+      "20250919_2247_N\xFAt Ch\u01A1i Pixel Nh\u1EB9 Nh\xE0ng_remix_01k5hadvakegpbax4ywneaw3jj_14": -1744473401
+      "20250919_2247_N\xFAt Ch\u01A1i Pixel Nh\u1EB9 Nh\xE0ng_remix_01k5hadvakegpbax4ywneaw3jj_15": 1820748344
+      "20250919_2247_N\xFAt Ch\u01A1i Pixel Nh\u1EB9 Nh\xE0ng_remix_01k5hadvakegpbax4ywneaw3jj_16": 1542890154
+      "20250919_2247_N\xFAt Ch\u01A1i Pixel Nh\u1EB9 Nh\xE0ng_remix_01k5hadvakegpbax4ywneaw3jj_17": 1046618620
+      "20250919_2247_N\xFAt Ch\u01A1i Pixel Nh\u1EB9 Nh\xE0ng_remix_01k5hadvakegpbax4ywneaw3jj_18": 89704506
+      "20250919_2247_N\xFAt Ch\u01A1i Pixel Nh\u1EB9 Nh\xE0ng_remix_01k5hadvakegpbax4ywneaw3jj_19": -601452627
+      "20250919_2247_N\xFAt Ch\u01A1i Pixel Nh\u1EB9 Nh\xE0ng_remix_01k5hadvakegpbax4ywneaw3jj_2": 1687831113
+      "20250919_2247_N\xFAt Ch\u01A1i Pixel Nh\u1EB9 Nh\xE0ng_remix_01k5hadvakegpbax4ywneaw3jj_20": -2098456541
+      "20250919_2247_N\xFAt Ch\u01A1i Pixel Nh\u1EB9 Nh\xE0ng_remix_01k5hadvakegpbax4ywneaw3jj_21": -1569435964
+      "20250919_2247_N\xFAt Ch\u01A1i Pixel Nh\u1EB9 Nh\xE0ng_remix_01k5hadvakegpbax4ywneaw3jj_22": 1968728123
+      "20250919_2247_N\xFAt Ch\u01A1i Pixel Nh\u1EB9 Nh\xE0ng_remix_01k5hadvakegpbax4ywneaw3jj_23": -927752742
+      "20250919_2247_N\xFAt Ch\u01A1i Pixel Nh\u1EB9 Nh\xE0ng_remix_01k5hadvakegpbax4ywneaw3jj_24": 160776523
+      "20250919_2247_N\xFAt Ch\u01A1i Pixel Nh\u1EB9 Nh\xE0ng_remix_01k5hadvakegpbax4ywneaw3jj_25": -1186838092
+      "20250919_2247_N\xFAt Ch\u01A1i Pixel Nh\u1EB9 Nh\xE0ng_remix_01k5hadvakegpbax4ywneaw3jj_26": 533846147
+      "20250919_2247_N\xFAt Ch\u01A1i Pixel Nh\u1EB9 Nh\xE0ng_remix_01k5hadvakegpbax4ywneaw3jj_27": 2059031557
+      "20250919_2247_N\xFAt Ch\u01A1i Pixel Nh\u1EB9 Nh\xE0ng_remix_01k5hadvakegpbax4ywneaw3jj_28": 38989107
+      "20250919_2247_N\xFAt Ch\u01A1i Pixel Nh\u1EB9 Nh\xE0ng_remix_01k5hadvakegpbax4ywneaw3jj_29": 1401582446
+      "20250919_2247_N\xFAt Ch\u01A1i Pixel Nh\u1EB9 Nh\xE0ng_remix_01k5hadvakegpbax4ywneaw3jj_3": 213929493
+      "20250919_2247_N\xFAt Ch\u01A1i Pixel Nh\u1EB9 Nh\xE0ng_remix_01k5hadvakegpbax4ywneaw3jj_30": 29973401
+      "20250919_2247_N\xFAt Ch\u01A1i Pixel Nh\u1EB9 Nh\xE0ng_remix_01k5hadvakegpbax4ywneaw3jj_31": -1374078755
+      "20250919_2247_N\xFAt Ch\u01A1i Pixel Nh\u1EB9 Nh\xE0ng_remix_01k5hadvakegpbax4ywneaw3jj_4": -1743223273
+      "20250919_2247_N\xFAt Ch\u01A1i Pixel Nh\u1EB9 Nh\xE0ng_remix_01k5hadvakegpbax4ywneaw3jj_5": 1890493583
+      "20250919_2247_N\xFAt Ch\u01A1i Pixel Nh\u1EB9 Nh\xE0ng_remix_01k5hadvakegpbax4ywneaw3jj_6": -1979460397
+      "20250919_2247_N\xFAt Ch\u01A1i Pixel Nh\u1EB9 Nh\xE0ng_remix_01k5hadvakegpbax4ywneaw3jj_7": -564039554
+      "20250919_2247_N\xFAt Ch\u01A1i Pixel Nh\u1EB9 Nh\xE0ng_remix_01k5hadvakegpbax4ywneaw3jj_8": 542652414
+      "20250919_2247_N\xFAt Ch\u01A1i Pixel Nh\u1EB9 Nh\xE0ng_remix_01k5hadvakegpbax4ywneaw3jj_9": -969778635
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1bef9d39d68cb334db59f430f753531a, type: 3}
+  m_Name: ThunderEffect
+  m_EditorClassIdentifier: 
+  id: 68898a93-bc3d-495d-aac5-d9c7bf2ba806
+  nameObj: Thunder
+  obj: {fileID: 8257655755726472048, guid: 243ae7c08d5e44d4cb61fa6cc251727d, type: 3}
+  damage: 25
+  speed: 0

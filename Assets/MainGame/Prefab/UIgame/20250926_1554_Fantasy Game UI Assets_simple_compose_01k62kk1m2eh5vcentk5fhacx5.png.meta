@@ -1,0 +1,580 @@
+fileFormatVersion: 2
+guid: c6b1e3a0411c74e41a420c714a8a62fb
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 0
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: iPhone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: 20250926_1554_Fantasy Game UI Assets_simple_compose_01k62kk1m2eh5vcentk5fhacx5_0
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 770
+        width: 695
+        height: 190
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7eba777832514934ab7fe1495e7c54e4
+      internalID: 1387082879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 20250926_1554_Fantasy Game UI Assets_simple_compose_01k62kk1m2eh5vcentk5fhacx5_1
+      rect:
+        serializedVersion: 2
+        x: 795
+        y: 773
+        width: 676
+        height: 189
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 05100fa596bb1c440979a4078a085572
+      internalID: -428213095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 20250926_1554_Fantasy Game UI Assets_simple_compose_01k62kk1m2eh5vcentk5fhacx5_2
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 637
+        width: 660
+        height: 85
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e9d36b2ac525a824bb56f04bcd5feb03
+      internalID: 322313289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 20250926_1554_Fantasy Game UI Assets_simple_compose_01k62kk1m2eh5vcentk5fhacx5_3
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 306
+        width: 307
+        height: 277
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e929bf74bf91484418667ca878fffedd
+      internalID: 1868693887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 20250926_1554_Fantasy Game UI Assets_simple_compose_01k62kk1m2eh5vcentk5fhacx5_4
+      rect:
+        serializedVersion: 2
+        x: 437
+        y: 307
+        width: 282
+        height: 279
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d5989d78b15fd6b4fba6d3ff60cf14a0
+      internalID: 1441677767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 20250926_1554_Fantasy Game UI Assets_simple_compose_01k62kk1m2eh5vcentk5fhacx5_5
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 66
+        width: 693
+        height: 210
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4dbd64818f62dea4aa333e1f09f5d1b0
+      internalID: -1769334274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 20250926_1554_Fantasy Game UI Assets_simple_compose_01k62kk1m2eh5vcentk5fhacx5_6
+      rect:
+        serializedVersion: 2
+        x: 804
+        y: 611
+        width: 120
+        height: 129
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a7f294fe460c3604994a413c6bfa0d56
+      internalID: -1674695123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 20250926_1554_Fantasy Game UI Assets_simple_compose_01k62kk1m2eh5vcentk5fhacx5_7
+      rect:
+        serializedVersion: 2
+        x: 969
+        y: 616
+        width: 126
+        height: 116
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1a55669d0ff6f8242acf9662c76151e6
+      internalID: 958304035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 20250926_1554_Fantasy Game UI Assets_simple_compose_01k62kk1m2eh5vcentk5fhacx5_8
+      rect:
+        serializedVersion: 2
+        x: 1125
+        y: 620
+        width: 113
+        height: 121
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e66589d3dfed15e418b0b6592c9ec090
+      internalID: 1426815828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 20250926_1554_Fantasy Game UI Assets_simple_compose_01k62kk1m2eh5vcentk5fhacx5_9
+      rect:
+        serializedVersion: 2
+        x: 1163
+        y: 474
+        width: 183
+        height: 104
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 09098777755382c419d7b3e9a88c6ddf
+      internalID: 495736648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 20250926_1554_Fantasy Game UI Assets_simple_compose_01k62kk1m2eh5vcentk5fhacx5_10
+      rect:
+        serializedVersion: 2
+        x: 1172
+        y: 339
+        width: 151
+        height: 130
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 12d79cc8752bdab40a9caf5c30e3f747
+      internalID: -2112832919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 20250926_1554_Fantasy Game UI Assets_simple_compose_01k62kk1m2eh5vcentk5fhacx5_11
+      rect:
+        serializedVersion: 2
+        x: 1238
+        y: 142
+        width: 154
+        height: 166
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6dc193b06ee7e904b8ab671e134365a8
+      internalID: 1433258374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 20250926_1554_Fantasy Game UI Assets_simple_compose_01k62kk1m2eh5vcentk5fhacx5_12
+      rect:
+        serializedVersion: 2
+        x: 1358
+        y: 450
+        width: 111
+        height: 124
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a8559f0c8b562924a90bb628265df138
+      internalID: -133104470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 20250926_1554_Fantasy Game UI Assets_simple_compose_01k62kk1m2eh5vcentk5fhacx5_13
+      rect:
+        serializedVersion: 2
+        x: 1273
+        y: 628
+        width: 104
+        height: 98
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 46ebe6f3a9579824e80caf7bbf9c655c
+      internalID: -470707037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 20250926_1554_Fantasy Game UI Assets_simple_compose_01k62kk1m2eh5vcentk5fhacx5_14
+      rect:
+        serializedVersion: 2
+        x: 1390
+        y: 618
+        width: 85
+        height: 114
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 00ac6003ea3610d48b2448265813423c
+      internalID: -1230179565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 20250926_1554_Fantasy Game UI Assets_simple_compose_01k62kk1m2eh5vcentk5fhacx5_15
+      rect:
+        serializedVersion: 2
+        x: 1354
+        y: 347
+        width: 109
+        height: 85
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 15b0ce7ac7fef8c49b02fa56950a5828
+      internalID: 1695041821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 20250926_1554_Fantasy Game UI Assets_simple_compose_01k62kk1m2eh5vcentk5fhacx5_16
+      rect:
+        serializedVersion: 2
+        x: 791
+        y: 465
+        width: 352
+        height: 117
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b71a88c85f7e887459b400970a12f680
+      internalID: -1461836213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 20250926_1554_Fantasy Game UI Assets_simple_compose_01k62kk1m2eh5vcentk5fhacx5_17
+      rect:
+        serializedVersion: 2
+        x: 790
+        y: 345
+        width: 352
+        height: 117
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 200004e10f00f9e468f3f73ecac28f3e
+      internalID: 793632184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 20250926_1554_Fantasy Game UI Assets_simple_compose_01k62kk1m2eh5vcentk5fhacx5_18
+      rect:
+        serializedVersion: 2
+        x: 790
+        y: 221
+        width: 352
+        height: 117
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d59d1448a18b44d4183596c0cccb35ea
+      internalID: -1878797374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 20250926_1554_Fantasy Game UI Assets_simple_compose_01k62kk1m2eh5vcentk5fhacx5_19
+      rect:
+        serializedVersion: 2
+        x: 790
+        y: 93
+        width: 352
+        height: 117
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 611a5710fb4fbc240b01e11a912ce0c5
+      internalID: 1312995040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5aaafc07637f2e0438c81a6f1c2a4a63
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      20250926_1554_Fantasy Game UI Assets_simple_compose_01k62kk1m2eh5vcentk5fhacx5_0: 1387082879
+      20250926_1554_Fantasy Game UI Assets_simple_compose_01k62kk1m2eh5vcentk5fhacx5_1: -428213095
+      20250926_1554_Fantasy Game UI Assets_simple_compose_01k62kk1m2eh5vcentk5fhacx5_10: -2112832919
+      20250926_1554_Fantasy Game UI Assets_simple_compose_01k62kk1m2eh5vcentk5fhacx5_11: 1433258374
+      20250926_1554_Fantasy Game UI Assets_simple_compose_01k62kk1m2eh5vcentk5fhacx5_12: -133104470
+      20250926_1554_Fantasy Game UI Assets_simple_compose_01k62kk1m2eh5vcentk5fhacx5_13: -470707037
+      20250926_1554_Fantasy Game UI Assets_simple_compose_01k62kk1m2eh5vcentk5fhacx5_14: -1230179565
+      20250926_1554_Fantasy Game UI Assets_simple_compose_01k62kk1m2eh5vcentk5fhacx5_15: 1695041821
+      20250926_1554_Fantasy Game UI Assets_simple_compose_01k62kk1m2eh5vcentk5fhacx5_16: -1461836213
+      20250926_1554_Fantasy Game UI Assets_simple_compose_01k62kk1m2eh5vcentk5fhacx5_17: 793632184
+      20250926_1554_Fantasy Game UI Assets_simple_compose_01k62kk1m2eh5vcentk5fhacx5_18: -1878797374
+      20250926_1554_Fantasy Game UI Assets_simple_compose_01k62kk1m2eh5vcentk5fhacx5_19: 1312995040
+      20250926_1554_Fantasy Game UI Assets_simple_compose_01k62kk1m2eh5vcentk5fhacx5_2: 322313289
+      20250926_1554_Fantasy Game UI Assets_simple_compose_01k62kk1m2eh5vcentk5fhacx5_3: 1868693887
+      20250926_1554_Fantasy Game UI Assets_simple_compose_01k62kk1m2eh5vcentk5fhacx5_4: 1441677767
+      20250926_1554_Fantasy Game UI Assets_simple_compose_01k62kk1m2eh5vcentk5fhacx5_5: -1769334274
+      20250926_1554_Fantasy Game UI Assets_simple_compose_01k62kk1m2eh5vcentk5fhacx5_6: -1674695123
+      20250926_1554_Fantasy Game UI Assets_simple_compose_01k62kk1m2eh5vcentk5fhacx5_7: 958304035
+      20250926_1554_Fantasy Game UI Assets_simple_compose_01k62kk1m2eh5vcentk5fhacx5_8: 1426815828
+      20250926_1554_Fantasy Game UI Assets_simple_compose_01k62kk1m2eh5vcentk5fhacx5_9: 495736648
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

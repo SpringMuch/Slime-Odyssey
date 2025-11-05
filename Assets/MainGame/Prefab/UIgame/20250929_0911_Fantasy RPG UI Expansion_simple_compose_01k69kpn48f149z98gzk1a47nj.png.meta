@@ -1,0 +1,624 @@
+fileFormatVersion: 2
+guid: 24a7979907cbf2e4197389919d798ae0
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 0
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: iPhone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: 20250929_0911_Fantasy RPG UI Expansion_simple_compose_01k69kpn48f149z98gzk1a47nj_0
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 802
+        width: 626
+        height: 165
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a696f3fb89b59df4493a15572e7d187e
+      internalID: 821860108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 20250929_0911_Fantasy RPG UI Expansion_simple_compose_01k69kpn48f149z98gzk1a47nj_1
+      rect:
+        serializedVersion: 2
+        x: 765
+        y: 801
+        width: 536
+        height: 171
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 374080d3f176360469843842571c4d33
+      internalID: 1037026643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 20250929_0911_Fantasy RPG UI Expansion_simple_compose_01k69kpn48f149z98gzk1a47nj_2
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 616
+        width: 625
+        height: 153
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 473b855224402e74db2cd59340398db2
+      internalID: -1845236941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 20250929_0911_Fantasy RPG UI Expansion_simple_compose_01k69kpn48f149z98gzk1a47nj_3
+      rect:
+        serializedVersion: 2
+        x: 765
+        y: 620
+        width: 525
+        height: 150
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c081ad13207209a4880123a021700e05
+      internalID: 821032228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 20250929_0911_Fantasy RPG UI Expansion_simple_compose_01k69kpn48f149z98gzk1a47nj_4
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 431
+        width: 625
+        height: 151
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 47c9e79cd8112e24a948b84a1702efeb
+      internalID: -655489294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 20250929_0911_Fantasy RPG UI Expansion_simple_compose_01k69kpn48f149z98gzk1a47nj_5
+      rect:
+        serializedVersion: 2
+        x: 763
+        y: 426
+        width: 521
+        height: 158
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d0ca6b7314108a1459c4fb67447bccbf
+      internalID: 597366781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 20250929_0911_Fantasy RPG UI Expansion_simple_compose_01k69kpn48f149z98gzk1a47nj_6
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 266
+        width: 306
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0b2225005f4f321458de1d79a295fd68
+      internalID: -2032373666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 20250929_0911_Fantasy RPG UI Expansion_simple_compose_01k69kpn48f149z98gzk1a47nj_7
+      rect:
+        serializedVersion: 2
+        x: 415
+        y: 266
+        width: 281
+        height: 126
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e25efde3b7218b345862d477180cada8
+      internalID: -16854435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 20250929_0911_Fantasy RPG UI Expansion_simple_compose_01k69kpn48f149z98gzk1a47nj_8
+      rect:
+        serializedVersion: 2
+        x: 780
+        y: 240
+        width: 120
+        height: 156
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a11b2554c13055a4f8f0f994e21e83f6
+      internalID: -1633160821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 20250929_0911_Fantasy RPG UI Expansion_simple_compose_01k69kpn48f149z98gzk1a47nj_9
+      rect:
+        serializedVersion: 2
+        x: 961
+        y: 227
+        width: 118
+        height: 173
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e57879dcaef5d204fa62c0e84cc240f5
+      internalID: 883626035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 20250929_0911_Fantasy RPG UI Expansion_simple_compose_01k69kpn48f149z98gzk1a47nj_10
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 231
+        width: 107
+        height: 179
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 948d1232e935a6c4a8a26abc6bdad390
+      internalID: -826887849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 20250929_0911_Fantasy RPG UI Expansion_simple_compose_01k69kpn48f149z98gzk1a47nj_11
+      rect:
+        serializedVersion: 2
+        x: 1322
+        y: 247
+        width: 125
+        height: 163
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a884c877c9819a74abb24243796b68cb
+      internalID: 1416051995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 20250929_0911_Fantasy RPG UI Expansion_simple_compose_01k69kpn48f149z98gzk1a47nj_12
+      rect:
+        serializedVersion: 2
+        x: 1322
+        y: 419
+        width: 153
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2abe40a7d75f53f4ea40e3ec4a50f7a3
+      internalID: -1216947179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 20250929_0911_Fantasy RPG UI Expansion_simple_compose_01k69kpn48f149z98gzk1a47nj_13
+      rect:
+        serializedVersion: 2
+        x: 1331
+        y: 600
+        width: 138
+        height: 162
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e2427c0a35aa6d347a7d1c67a569d3b0
+      internalID: -1772698764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 20250929_0911_Fantasy RPG UI Expansion_simple_compose_01k69kpn48f149z98gzk1a47nj_14
+      rect:
+        serializedVersion: 2
+        x: 1338
+        y: 812
+        width: 127
+        height: 167
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c764c7de78ba7ed47a7acdf916f423e5
+      internalID: -1456004567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 20250929_0911_Fantasy RPG UI Expansion_simple_compose_01k69kpn48f149z98gzk1a47nj_15
+      rect:
+        serializedVersion: 2
+        x: 957
+        y: 71
+        width: 129
+        height: 135
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3345acc05b8525f4190bf7df1efeba1a
+      internalID: 830985422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 20250929_0911_Fantasy RPG UI Expansion_simple_compose_01k69kpn48f149z98gzk1a47nj_16
+      rect:
+        serializedVersion: 2
+        x: 1141
+        y: 66
+        width: 114
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0da06a83b558a81489ba4a96af83dcbe
+      internalID: 560757265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 20250929_0911_Fantasy RPG UI Expansion_simple_compose_01k69kpn48f149z98gzk1a47nj_17
+      rect:
+        serializedVersion: 2
+        x: 1320
+        y: 71
+        width: 134
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a48f92e2c900d3742b6d1313857ce7a5
+      internalID: -1105792068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 20250929_0911_Fantasy RPG UI Expansion_simple_compose_01k69kpn48f149z98gzk1a47nj_18
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 60
+        width: 167
+        height: 166
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 31c5253be44c31a469be99d8a8e825e5
+      internalID: 1961186397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 20250929_0911_Fantasy RPG UI Expansion_simple_compose_01k69kpn48f149z98gzk1a47nj_19
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 67
+        width: 125
+        height: 160
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 15fd13cc04dc7fc43b391a00590906bb
+      internalID: -799069417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 20250929_0911_Fantasy RPG UI Expansion_simple_compose_01k69kpn48f149z98gzk1a47nj_20
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 61
+        width: 223
+        height: 163
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: db2ace87309917145ad6c8bd09935d1b
+      internalID: -692607077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 20250929_0911_Fantasy RPG UI Expansion_simple_compose_01k69kpn48f149z98gzk1a47nj_21
+      rect:
+        serializedVersion: 2
+        x: 745
+        y: 66
+        width: 192
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 23d517219bb567641a7aecc8a29eca57
+      internalID: 1801753620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 7d332c27f43aa364eaa7e722103f89c7
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      20250929_0911_Fantasy RPG UI Expansion_simple_compose_01k69kpn48f149z98gzk1a47nj_0: 821860108
+      20250929_0911_Fantasy RPG UI Expansion_simple_compose_01k69kpn48f149z98gzk1a47nj_1: 1037026643
+      20250929_0911_Fantasy RPG UI Expansion_simple_compose_01k69kpn48f149z98gzk1a47nj_10: -826887849
+      20250929_0911_Fantasy RPG UI Expansion_simple_compose_01k69kpn48f149z98gzk1a47nj_11: 1416051995
+      20250929_0911_Fantasy RPG UI Expansion_simple_compose_01k69kpn48f149z98gzk1a47nj_12: -1216947179
+      20250929_0911_Fantasy RPG UI Expansion_simple_compose_01k69kpn48f149z98gzk1a47nj_13: -1772698764
+      20250929_0911_Fantasy RPG UI Expansion_simple_compose_01k69kpn48f149z98gzk1a47nj_14: -1456004567
+      20250929_0911_Fantasy RPG UI Expansion_simple_compose_01k69kpn48f149z98gzk1a47nj_15: 830985422
+      20250929_0911_Fantasy RPG UI Expansion_simple_compose_01k69kpn48f149z98gzk1a47nj_16: 560757265
+      20250929_0911_Fantasy RPG UI Expansion_simple_compose_01k69kpn48f149z98gzk1a47nj_17: -1105792068
+      20250929_0911_Fantasy RPG UI Expansion_simple_compose_01k69kpn48f149z98gzk1a47nj_18: 1961186397
+      20250929_0911_Fantasy RPG UI Expansion_simple_compose_01k69kpn48f149z98gzk1a47nj_19: -799069417
+      20250929_0911_Fantasy RPG UI Expansion_simple_compose_01k69kpn48f149z98gzk1a47nj_2: -1845236941
+      20250929_0911_Fantasy RPG UI Expansion_simple_compose_01k69kpn48f149z98gzk1a47nj_20: -692607077
+      20250929_0911_Fantasy RPG UI Expansion_simple_compose_01k69kpn48f149z98gzk1a47nj_21: 1801753620
+      20250929_0911_Fantasy RPG UI Expansion_simple_compose_01k69kpn48f149z98gzk1a47nj_3: 821032228
+      20250929_0911_Fantasy RPG UI Expansion_simple_compose_01k69kpn48f149z98gzk1a47nj_4: -655489294
+      20250929_0911_Fantasy RPG UI Expansion_simple_compose_01k69kpn48f149z98gzk1a47nj_5: 597366781
+      20250929_0911_Fantasy RPG UI Expansion_simple_compose_01k69kpn48f149z98gzk1a47nj_6: -2032373666
+      20250929_0911_Fantasy RPG UI Expansion_simple_compose_01k69kpn48f149z98gzk1a47nj_7: -16854435
+      20250929_0911_Fantasy RPG UI Expansion_simple_compose_01k69kpn48f149z98gzk1a47nj_8: -1633160821
+      20250929_0911_Fantasy RPG UI Expansion_simple_compose_01k69kpn48f149z98gzk1a47nj_9: 883626035
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1bef9d39d68cb334db59f430f753531a, type: 3}
+  m_Name: Water'
+  m_EditorClassIdentifier: 
+  id: ed802c3a-5edc-4642-a8cf-f29feec21993
+  nameObj: Water
+  obj: {fileID: 4621841269993640423, guid: fb68ae1295a3a2848ace35e8b8baaa3e, type: 3}
+  damage: 1
+  speed: 2

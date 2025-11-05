@@ -1,0 +1,278 @@
+fileFormatVersion: 2
+guid: 1cdb25bfded7f3f4a8ad885738bccad8
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 0
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: iPhone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: 20250919_2220_Slime Game UI Buttons_simple_compose_01k5h8vyq8fj7acre9nvs0a4r9_0
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 640
+        width: 638
+        height: 319
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9b9ab1f03c8c026478dad6b9e96038e2
+      internalID: -1918082997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 20250919_2220_Slime Game UI Buttons_simple_compose_01k5h8vyq8fj7acre9nvs0a4r9_2
+      rect:
+        serializedVersion: 2
+        x: 808
+        y: 640
+        width: 664
+        height: 321
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 75eaf53354d264940895e622d1d3eb0a
+      internalID: -593444541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 20250919_2220_Slime Game UI Buttons_simple_compose_01k5h8vyq8fj7acre9nvs0a4r9_6
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 343
+        width: 636
+        height: 292
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b9d0a8c38f040b44eb5341654070c8ef
+      internalID: -1556352507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 20250919_2220_Slime Game UI Buttons_simple_compose_01k5h8vyq8fj7acre9nvs0a4r9_8
+      rect:
+        serializedVersion: 2
+        x: 808
+        y: 343
+        width: 663
+        height: 292
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 40fbd51803e995645817aa707bb79fff
+      internalID: -1475167798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 20250919_2220_Slime Game UI Buttons_simple_compose_01k5h8vyq8fj7acre9nvs0a4r9_9
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 43
+        width: 636
+        height: 282
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 569ba24a23761b24b9bd30ee20cd9fcf
+      internalID: -1461144194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 20250919_2220_Slime Game UI Buttons_simple_compose_01k5h8vyq8fj7acre9nvs0a4r9_11
+      rect:
+        serializedVersion: 2
+        x: 806
+        y: 42
+        width: 668
+        height: 286
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 976a1e7690fb60842bc85e90d03c779e
+      internalID: 1134635707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 08af1b1f4c4a3714eb31b16e40a264a0
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      20250919_2220_Slime Game UI Buttons_simple_compose_01k5h8vyq8fj7acre9nvs0a4r9_0: -1918082997
+      20250919_2220_Slime Game UI Buttons_simple_compose_01k5h8vyq8fj7acre9nvs0a4r9_1: -692478893
+      20250919_2220_Slime Game UI Buttons_simple_compose_01k5h8vyq8fj7acre9nvs0a4r9_10: -1050469629
+      20250919_2220_Slime Game UI Buttons_simple_compose_01k5h8vyq8fj7acre9nvs0a4r9_11: 1134635707
+      20250919_2220_Slime Game UI Buttons_simple_compose_01k5h8vyq8fj7acre9nvs0a4r9_2: -593444541
+      20250919_2220_Slime Game UI Buttons_simple_compose_01k5h8vyq8fj7acre9nvs0a4r9_3: -1036122471
+      20250919_2220_Slime Game UI Buttons_simple_compose_01k5h8vyq8fj7acre9nvs0a4r9_4: 1808473500
+      20250919_2220_Slime Game UI Buttons_simple_compose_01k5h8vyq8fj7acre9nvs0a4r9_5: -1058224062
+      20250919_2220_Slime Game UI Buttons_simple_compose_01k5h8vyq8fj7acre9nvs0a4r9_6: -1556352507
+      20250919_2220_Slime Game UI Buttons_simple_compose_01k5h8vyq8fj7acre9nvs0a4r9_7: 1191978493
+      20250919_2220_Slime Game UI Buttons_simple_compose_01k5h8vyq8fj7acre9nvs0a4r9_8: -1475167798
+      20250919_2220_Slime Game UI Buttons_simple_compose_01k5h8vyq8fj7acre9nvs0a4r9_9: -1461144194
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
